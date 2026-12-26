@@ -8,8 +8,8 @@ ra2 = "games/ra2/game.toml"
 yr = "games/yr/game.toml"
 
 [setup]
-# Game submodules setup.ps1 checks out. The others stay uninitialized (game checkouts are optional).
-games = ["dune2000", "tibsun", "ra2", "yr"]
+# Game submodules setup.ps1 checks out when no game is named. The others are not published yet; game checkouts are optional.
+games = ["dune2000"]
 
 [packs]
 # Releases `ws toolchain install` and `ws originals install` fetch a missing local/packs/<name>.zip from. Every file is still

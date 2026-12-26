@@ -8,9 +8,9 @@ This repository brings the parts together and sets up everything needed to build
 | Repository | What |
 |---|---|
 | [Dune2000_Decomp](https://github.com/OpenTS-Developers/Dune2000_Decomp) | *Dune 2000* |
-| [TibSun_Decomp](https://github.com/OpenTS-Developers/TibSun_Decomp) | *Tiberian Sun* |
-| [RedAlert2_Decomp](https://github.com/OpenTS-Developers/RedAlert2_Decomp) | *Red Alert 2* |
-| [YurisRevenge_Decomp](https://github.com/OpenTS-Developers/YurisRevenge_Decomp) | *Yuri's Revenge* |
+| TibSun_Decomp | *Tiberian Sun* (not published yet) |
+| RedAlert2_Decomp | *Red Alert 2* (not published yet) |
+| YurisRevenge_Decomp | *Yuri's Revenge* (not published yet) |
 | [VQALib_Decomp](https://github.com/OpenTS-Developers/VQALib_Decomp) | the movie player that all four games use |
 | [Decomp_Toolkit](https://github.com/OpenTS-Developers/Decomp_Toolkit) | the build, comparison and diagnosis tools behind the `ws` command |
 | [Decomp_Rules](https://github.com/OpenTS-Developers/Decomp_Rules) | how the reconstruction is done |
@@ -23,7 +23,7 @@ To read the code, go to a game's repository. To build or change it, start here.
 - Git and x86-64 CPython 3.13 on `PATH`. Include the Python `venv` module. Check that `python --version` reports 3.13.
 - A short clone path such as `C:\src\Decomp_Workspace`. Build TEMP paths must fit in 48 characters.
 
-Run these commands in PowerShell from a short parent directory. Setup downloads the compilers, diffzilla and original executables.
+Run these commands in PowerShell from a short parent directory. Setup installs *Dune 2000*: it downloads the compilers, diffzilla and the original executable.
 You need no other compiler, SDK or game installation. Stop if a checkout fails or doctor reports any failures.
 
 ```powershell
@@ -58,8 +58,8 @@ Agents start at [AGENTS.md](AGENTS.md).
 
 ## Setup options
 
-- **One game only:** run `.\ws.cmd toolchain install vc5-crt` after cloning if it is a Visual C++ 6 game, whose linker needs that component's `QSORT.C`. Then
-  use `powershell -NoProfile -ExecutionPolicy Bypass -File setup.ps1 -NoReference -Games tibsun`.
+- **Other games:** setup installs *Dune 2000* unless you name the games: `powershell -NoProfile -ExecutionPolicy Bypass -File setup.ps1 -NoReference dune2000 ra2`.
+  The Visual C++ 6 games also need the `vc5-crt` component, which comes with *Dune 2000*. The other games can be installed once they are published.
 - **Reference objects:** without `-NoReference`, setup also exports each game's reference objects, which takes several minutes per game. Building and comparing
   do not need them. `.\ws.cmd ref GAME --keep-selector` exports them later; without `--keep-selector` it also updates the tracked selection.
 - **Your own copies:** setup downloads the compilers and executables as packs and checks every file's hash. `ws toolchain install COMPONENT --from PATH` and
