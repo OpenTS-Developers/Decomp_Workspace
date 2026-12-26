@@ -1,0 +1,35 @@
+[submodule "rules"]
+	path = rules
+	url = https://github.com/OpenTS-Developers/Decomp_Rules.git
+	branch = main
+	update = checkout
+[submodule "toolkit"]
+	path = toolkit
+	url = https://github.com/OpenTS-Developers/Decomp_Toolkit.git
+	branch = main
+	update = checkout
+[submodule "games/dune2000"]
+	path = games/dune2000
+	url = https://github.com/OpenTS-Developers/Dune2000_Decomp.git
+	branch = main
+	update = none
+[submodule "games/tibsun"]
+	path = games/tibsun
+	url = https://github.com/OpenTS-Developers/TibSun_Decomp.git
+	branch = main
+	update = none
+[submodule "games/ra2"]
+	path = games/ra2
+	url = https://github.com/OpenTS-Developers/RedAlert2_Decomp.git
+	branch = main
+	update = none
+[submodule "libs/vqalib"]
+	path = libs/vqalib
+	url = https://github.com/OpenTS-Developers/VQALib_Decomp.git
+	branch = main
+	update = checkout
+[submodule "games/yr"]
+	path = games/yr
+	url = https://github.com/OpenTS-Developers/YurisRevenge_Decomp.git
+	branch = main
+	update = none

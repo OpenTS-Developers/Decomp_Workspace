@@ -1,0 +1,23 @@
+# Games in this workspace. Each entry points at the game's game.toml (paths are relative to this file).
+schema = 1
+
+[games]
+dune2000 = "games/dune2000/game.toml"
+tibsun = "games/tibsun/game.toml"
+ra2 = "games/ra2/game.toml"
+yr = "games/yr/game.toml"
+
+[setup]
+# Game submodules setup.ps1 checks out. The others stay uninitialized (game checkouts are optional).
+games = ["dune2000", "tibsun", "ra2", "yr"]
+
+[packs]
+# Releases `ws toolchain install` and `ws originals install` fetch a missing local/packs/<name>.zip from. Every file is still
+# checked against the component manifests and game.toml hashes; these repositories are the only place such bytes are stored.
+toolchains = { repo = "OpenTS-Developers/Decomp_Toolchains", tag = "v7" }
+originals = { repo = "OpenTS-Developers/Decomp_Originals", tag = "v1" }
+
+[instructions]
+# Checked by `ws doctor` (toolkit/ws_instructions.py): budgets, dated sections, links, skill headers.
+contract = "AGENTS.md"     # workspace contract, at most 4 KB
+rules = "rules"            # rules repository: core, compilers/, skills/

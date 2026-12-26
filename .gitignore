@@ -1,0 +1,15 @@
+# Machine-specific and derived files: toolchains, originals, builds, references, scratch (see toolkit/ws_paths.py).
+/local/
+# Rendered by toolkit/render-mcp-config.py from .mcp.json.template.
+/.mcp.json
+__pycache__/
+# Never commit executables, databases, toolchain binaries or build outputs (game resources are committed in the game repositories).
+*.exe
+*.dll
+*.DAT
+*.idb
+*.i64
+*.obj
+*.pdb
+*.lib
+*.iso

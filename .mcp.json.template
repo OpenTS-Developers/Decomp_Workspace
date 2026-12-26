@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "diffzilla": {
+      "command": "${WORKSPACE}/local/tools/diffzilla/venv/Scripts/python.exe",
+      "args": ["-m", "diffzilla_mcp", "connect", "--config", "${DIFFZILLA_HOST_CONFIG}"]
+    },
+    "ida-pro-mcp": {
+      "optional": "ida",
+      "command": "${IDA_MCP_PYTHON}",
+      "args": ["${IDA_MCP_SERVER}", "--ida-rpc", "${IDA_MCP_RPC}"]
+    }
+  }
+}
