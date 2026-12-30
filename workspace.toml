@@ -17,8 +17,8 @@ games = ["dune2000"]
 [packs]
 # Releases `ws toolchain install` and `ws originals install` fetch a missing local/packs/<name>.zip from. Every file is still
 # checked against the component manifests and game.toml hashes; these repositories are the only place such bytes are stored.
-toolchains = { repo = "OpenTS-Developers/Decomp_Toolchains", tag = "v7" }
-originals = { repo = "OpenTS-Developers/Decomp_Originals", tag = "v1" }
+toolchains = { repo = "OpenTS-Developers/Decomp_Toolchains", tag = "v8" }
+originals = { repo = "OpenTS-Developers/Decomp_Originals", tag = "v3" }
 
 [instructions]
 # Checked by `ws doctor` (toolkit/ws_instructions.py): budgets, dated sections, links, skill headers.
