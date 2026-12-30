@@ -3,6 +3,9 @@ schema = 1
 
 [games]
 dune2000 = "games/dune2000/game.toml"
+dune2000-103 = "games/dune2000/patches/103/game.toml"
+dune2000-102 = "games/dune2000/patches/102/game.toml"
+dune2000-102i = "games/dune2000/patches/102i/game.toml"
 tibsun = "games/tibsun/game.toml"
 ra2 = "games/ra2/game.toml"
 yr = "games/yr/game.toml"
